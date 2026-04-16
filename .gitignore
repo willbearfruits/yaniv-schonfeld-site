@@ -1,0 +1,9 @@
+.codex
+.DS_Store
+*.swp
+*.swo
+.~lock.*#
+tabs/
+docs/
+tools/
+assets/source-images/**/*
